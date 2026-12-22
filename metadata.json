@@ -1,0 +1,6 @@
+{
+  "name": "Prism Drop",
+  "description": "Addictive jewel block puzzle game with explosive combos, Adventure levels, boosters, rewarded video ads, in-app store, and PRO Ad-Free upgrade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
